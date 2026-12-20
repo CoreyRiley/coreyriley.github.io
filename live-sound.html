@@ -88,12 +88,29 @@ footer a{color:var(--aqua)}
 footer .links{display:flex;gap:22px;flex-wrap:wrap;margin:0}
 footer .links a{text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
 footer .links a:hover,footer .links a:focus-visible{text-decoration:underline}
+.steps{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;counter-reset:st}
+.steps li{counter-increment:st;background:var(--bg);border-radius:14px;padding:20px;border-top:4px solid var(--deep)}
+.steps li::before{content:"Step " counter(st);display:block;font-weight:600;color:var(--acc-ink);font-size:14px;margin-bottom:4px}
+.steps li strong{display:block;font-family:Fraunces,serif;font-size:19px;font-weight:600;margin-bottom:4px}
+.steps li span{font-size:16px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:16px;margin:8px 0 28px}
+.stats div{border-top:2px solid rgba(255,255,255,.35);padding-top:12px}
+.stats b{display:block;font:650 clamp(40px,5vw,56px)/1 Fraunces,Georgia,serif;color:var(--aqua)}
+.stats span{color:var(--onsoft);font-size:15px}
+.levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.levels .card{border-top:4px solid var(--deep)}
+.levels .card .lv{font-size:14px;font-weight:600;color:var(--acc-ink);margin-bottom:4px}
+.levels .chips{margin-top:14px}.levels .chips li{background:var(--bg);font-size:14px;padding:5px 12px}
+.path{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px}
+.path li{background:var(--card);border-radius:12px;padding:14px 16px}
+.path b{display:block;font-family:Fraunces,serif;font-size:18px;font-weight:600}
+.path span{color:var(--soft);font-size:14px}
 #gform{width:100%;height:1100px;border:0;border-radius:14px;background:#fff;display:block}
 .note{font-size:15px;color:var(--soft)}
 </style>
 </head>
 <body>
-<nav class="site" aria-label="Site"><a class="name" href="index.html">Corey Riley</a><div class="scroll"><a href="about.html">About</a><a href="teaching.html">Teaching</a><a href="live-sound.html" class="on" aria-current="page">Live sound</a><a href="leadership.html">Leadership</a><a href="training.html">Training</a><a href="contact.html" class="cta">Contact</a></div></nav>
+<nav class="site" aria-label="Site"><a class="name" href="index.html">Corey Riley</a><div class="scroll"><a href="about.html">About</a><a href="teaching.html">Teaching</a><a href="live-sound.html" class="on" aria-current="page">Live sound</a><a href="leadership.html">Leadership</a><a href="training.html">Training</a><a href="consultation.html">Consulting</a><a href="contact.html" class="cta">Contact</a></div></nav>
 <header class="band dark pagehead"><div class="in"><div class="kicker">Live sound</div><h1>Live sound</h1><p class="lead">Technical Director of the Skaneateles Festival since 2016, and a front of house and monitor engineer.</p></div></header>
 <section class="band" style="background:var(--card)">
   <div class="in two">
